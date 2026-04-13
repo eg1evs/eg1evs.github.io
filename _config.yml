@@ -1,0 +1,12 @@
+title: Sergey K. Egiev
+baseurl: ""
+url: "https://eg1evs.github.io"
+permalink: /blog/:year/:slug/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
